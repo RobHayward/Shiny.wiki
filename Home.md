@@ -1,0 +1,1 @@
+The Example06 from Shiny tests is the place for the DOTA survey. 
